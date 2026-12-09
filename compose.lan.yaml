@@ -1,5 +1,7 @@
-# Opcional: aplicar somente depois de verificar o firewall do host Windows.
+# Opcional: expõe o dashboard na rede local. Use SOMENTE em rede confiável e depois de revisar o firewall.
+#   CASSINO_LAN_IP=<IP privado desta máquina> docker compose -f compose.yaml -f compose.lan.yaml up -d
+# (o dashboard continua também em 127.0.0.1:3000). Não há autenticação no dashboard: não exponha na internet.
 services:
   frontend:
     ports:
-      - '192.168.0.121:3000:8080'
+      - '${CASSINO_LAN_IP:?defina CASSINO_LAN_IP com o IP privado desta máquina}:3000:8080'

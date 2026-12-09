@@ -1,11 +1,49 @@
+# Segredos e configuração local
 .env
 .env.*
 !.env.example
+*.pem
+*.key
+
+# Instruções de agentes / notas pessoais (contêm caminhos locais; não fazem parte do produto)
+AGENTS.md
+CLAUDE.md
+LEIA-ME.md
+.claude/
+.cursor/
+.codex/
+
+# Dependências e artefatos de build
 node_modules/
 dist/
+build/
+coverage/
+*.tsbuildinfo
+.vite/
 .venv/
+venv/
 __pycache__/
+*.py[cod]
 .pytest_cache/
 .coverage
+bin/
+obj/
+
+# Dados e backups locais
 *.dump
-.claude/settings.local.json
+*.sql.gz
+*.bak
+backups/
+
+# Logs e temporários
+*.log
+npm-debug.log*
+*.tmp
+tmp/
+
+# Editor / sistema operacional
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
